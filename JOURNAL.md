@@ -1,7 +1,7 @@
 ---
 title: "Livingston - Reverse beatsaber map"
 author: "@Minecraftchest2"
-description: "Describe your project in a short sentence!"
+description: "A modchart for beatsaber for Livingston's Reverse"
 created_at: "10-05-2025"
 ---
 # October 5th: Selected song and started work on the map.
